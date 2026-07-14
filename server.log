@@ -1,0 +1,7 @@
+
+> study-system-login@1.0.0 start
+> node server.js
+
+Γùç injected env (6) from .env // tip: Γùê encrypted .env [www.dotenvx.com]
+MySQL database initialized successfully.
+Server running on http://localhost:56208

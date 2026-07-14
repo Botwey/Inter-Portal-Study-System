@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Create Account</title>
+    <link rel="stylesheet" href="CSS/styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="topbar">
+        <div class="brand">Study System</div>
+        <a href="index.html" class="top-link">Back to sign in</a>
+      </header>
+
+      <main class="content-grid">
+        <section class="info-panel">
+          <div class="panel-badge">Create Your Account</div>
+          <h1>Join the learning portal</h1>
+          <p>Register as a student or teacher and get access to your personalized study workspace.</p>
+          <div class="feature-list">
+            <div class="feature-card">
+              <strong>01</strong>
+              <span>Secure account registration</span>
+            </div>
+            <div class="feature-card">
+              <strong>02</strong>
+              <span>Auto-generated username</span>
+            </div>
+            <div class="feature-card">
+              <strong>03</strong>
+              <span>Verified credentials for sign-in</span>
+            </div>
+          </div>
+        </section>
+
+        <section class="login-panel">
+          <div class="login-card">
+            <img src="utils/logo.png" alt="Study System logo" class="auth-hero-image" />
+            <h2>Create account</h2>
+            <p>Fill in the details below to register.</p>
+
+            <form id="signupForm" novalidate>
+              <label class="field">
+                <span>Full name</span>
+                <input id="fullName" type="text" placeholder="Enter your full name" required />
+              </label>
+
+              <label class="field">
+                <span>Role</span>
+                <select id="signupRole">
+                  <option value="student">Student</option>
+                  <option value="teacher">Teacher</option>
+                </select>
+              </label>
+
+              <label class="field" id="indexNumberField">
+                <span>Index number</span>
+                <input id="indexNumber" type="text" placeholder="Enter your index number" />
+              </label>
+
+              <label class="field">
+                <span>Create password</span>
+                <input id="signupPassword" type="password" placeholder="Create a secure password" required />
+              </label>
+
+              <button type="submit">Create account</button>
+              <p id="signupMessage" class="form-message" aria-live="polite"></p>
+              <div id="signupCredentials" class="signup-credentials" hidden>
+                <h3>Your sign-in details</h3>
+                <p><strong>Username:</strong> <span id="createdUsername">-</span></p>
+                <p><strong>Password:</strong> <span id="createdPassword">-</span></p>
+              </div>
+              <p id="signupActions" class="form-link-row" hidden>
+                <a href="index.html" class="button-secondary">Sign in</a>
+              </p>
+            </form>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="JS/script.js"></script>
+  </body>
+</html>
